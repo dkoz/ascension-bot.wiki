@@ -1,10 +1,8 @@
-## Installation (Windows)
-
 ## Requirements
 * [Python 3.10+](https://www.python.org/downloads/)
 * [Github](https://gitforwindows.org/)
 
-## Installation with powershell.
+## Installation (Windows)
 If `py` from my instructions does not work, try `python` for the commands.
 
 1. Open Windows Powershell and create the new directory.
