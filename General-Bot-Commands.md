@@ -26,3 +26,11 @@ Just a small list of utility commands:
  - `[p]guilds`: Show list of guilds that your bot is apart of.
  - `[p]serverstats`: Gets details list of information about your guild.
  - `[p]userinfo`: Look up information about a user on your server.
+
+## Embed Commands
+List of commands for the embed cog:
+ - `[p]embed say`: Send a message as the bot.
+ - `[p]embed edit`: Send an embedded message as the bot.
+ - `[p]embed embed`: Edit a message sent by the bot.
+ - `[p]embed editembed`: Edit an embedded message sent by the bot.
+ - `[p]embed addbutton`: Add a button to an embedded message sent by the bot.
