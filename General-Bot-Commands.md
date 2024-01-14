@@ -1,3 +1,6 @@
+## Slash Commands
+The main commands can be seen and utilized just by typing `/` in the chat box and selecting your discord bot. You can also use `/help` or `/prefixhelp` if you want a full list of commands with their description. 
+
 ## Simple Ticket Cog
 The ticket system is still in early development. The concept is to create a simple ticket system that opens tickets as threads and logs them to a designated channel.
 
@@ -17,3 +20,9 @@ Type `[p]admin` to show a list of admin commands:
  - `[p]admin mute`: Mutes user for designated time.
  - `[p]admin unmute`: Unmutes a user in your discord.
  - `[p]admin timeout`: Timeout a user for a specified amount of time.
+
+## Utility Commands
+Just a small list of utility commands:
+ - `[p]guilds`: Show list of guilds that your bot is apart of.
+ - `[p]serverstats`: Gets details list of information about your guild.
+ - `[p]userinfo`: Look up information about a user on your server.
