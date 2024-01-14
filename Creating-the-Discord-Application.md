@@ -1,5 +1,3 @@
-## Creating the Discord Application
-
 This section covers the process of creating a Discord application, inviting the bot to your server, and enabling intents for proper functionality.
 
 ## Creating a Discord Application
