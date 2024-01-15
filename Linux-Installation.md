@@ -1,5 +1,14 @@
+## Install Dependencies
+1. Update the package list.
+```
+sudo apt update
+```
+2. Install the dependencies.
+```
+sudo apt install python3.10 python3.10-venv python3.10-dev git virtualenv nano
+```
+
 ## Installation (Linux)
->Requires Python 3.10+
 
 1. Create a new user and switch to it.a
 ```
