@@ -66,3 +66,24 @@ sudo systemctl start ascension.service
 sudo systemctl status ascension.service
 sudo journalctl -eu ascension.service
 ```
+
+## Updating the bot
+1. Switch to the bot user and cd into the directory.
+```
+su - ascension
+cd ascension-bot
+```
+
+2. Pull the latest changes and run the requirements again.
+```
+git pull
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+3. Restart the bot and verify that it's running.
+```
+sudo systemctl restart ascension.service
+sudo systemctl status ascension.service
+sudo journalctl -eu ascension.service
+```
