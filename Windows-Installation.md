@@ -3,7 +3,7 @@
 * [Github](https://gitforwindows.org/)
 
 ## Installation (Windows)
-If `py` from my instructions does not work, try `python` for the commands.
+If `python` from my instructions does not work, try `py` for the commands.
 
 1. Open Windows Powershell and create the new directory.
 ```
@@ -12,7 +12,8 @@ mkdir c:/ascension; cd c:/ascension
 2. Clone the repository and install the requirements.
 ```
 git clone https://github.com/dkoz/ascension-bot; cd ascension-bot
-py -m pip install -r requirements.txt
+python -m pip install setuptools
+python -m pip install -r requirements.txt
 ```
 3. Configure the env variables with your bots information.
 ```
@@ -21,5 +22,5 @@ notepad .env
 ```
 4. Start the bot
 ```
-py main.py
+python main.py
 ```
