@@ -1,7 +1,7 @@
-Welcome to the ascension-bot wiki!
+Welcome to the Ascension Bot wiki!
 
-## Server Config
-1. Created a `config.json` inside the data folder.
+## Server RCON Configuration
+1. Rename the `config.json.example` to `config.json`
 
 2. Contents of the `config.json`.
 ```
