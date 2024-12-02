@@ -1,5 +1,5 @@
 ## Requirements
-* [Python 3.10+](https://www.python.org/downloads/)
+* [Python 3.11+](https://www.python.org/downloads/)
 * [Github](https://gitforwindows.org/)
 
 ## Installation (Windows)
